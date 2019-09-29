@@ -1,6 +1,6 @@
-# What's the Rainbow Task Note app?
+# What's the QuanXin Homestay Reservation app?
 
-Rainbow Task Note is an app that mange on your task. It can help you make a good plan and correct the habit of forgetfulness.Use it for scheduling and tracking your task, or you can set an clock to ramaind you accomplish your goals.
+QuanXin Homestay Reservation app provide users with a clean and tidy living experience.We choose the best boarding houses in the city,reasonable Price and Convenient Travel.Welcome to your use.
 
 # Any Problem?
 
