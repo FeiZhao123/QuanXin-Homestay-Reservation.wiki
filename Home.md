@@ -4,4 +4,4 @@ QuanXin Homestay Reservation app provide users with a clean and tidy living expe
 
 # Any Problem?
 
-if you find some bugs or have advice,please contact us:1815515123@qq.com
+if you find some bugs or have advice,please contact us:DrewEarthazCeG@yahoo.com
